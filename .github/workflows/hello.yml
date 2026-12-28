@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Welcome message
-        run: echo "I am learning for my next carrier path!"
+        run: echo "I am learning to be a cloud engineer!"
 
       - name: Check operating system
         run: uname -a
