@@ -1,0 +1,19 @@
+name: My First DevSecOps Pipeline
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome message
+        run: echo "My DevSecOps journey starts today!"
+
+      - name: Check operating system
+        run: uname -a
