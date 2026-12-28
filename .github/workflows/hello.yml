@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: Welcome message
-        run: echo "My DevSecOps journey starts today!"
+        run: echo "I am learning for my next carrier path!"
 
       - name: Check operating system
         run: uname -a
